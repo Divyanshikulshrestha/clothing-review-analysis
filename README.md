@@ -17,7 +17,7 @@
 **Tools:** Python, pandas, scikit-learn, VADER, Matplotlib, Seaborn, Google Colab
 
 ## Results
-![Keyword mentions in negative reviews by department](themes (1).png)
+![Keyword mentions in negative reviews by department](themes.png)
 
 Fit keywords were the most common in every department, especially Bottoms (72%). Trend has only 21 negative reviews.
 
